@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>나만의 ZEP 맵 포탈</title>
+
+  <!-- 외부 CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- 외부 JS -->
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div id="sidebar">
+    <h1>나만의 ZEP 맵</h1>
+
+    <div class="section-title">👋 안내</div>
+    <p id="welcome-text">
+      오른쪽 화면에서 ZEP 월드가 로딩됩니다.<br>
+      전체 화면 또는 다른 맵 이동 버튼을 눌러보세요.
+    </p>
+
+    <div class="section-title">🧭 빠른 이동</div>
+    <button class="btn" onclick="changeWorld('https://zep.us/play/abcd1234')">
+      기본 맵으로 이동
+    </button>
+    <button class="btn" onclick="changeWorld('https://zep.us/play/efgh5678')">
+      서브 맵으로 이동
+    </button>
+
+    <div class="section-title">🖥 화면 모드</div>
+    <button class="btn" onclick="openFullscreen()">새 창에서 열기</button>
+
+    <div class="section-title">ℹ 이용 안내</div>
+    <ul>
+      <li>ZEP에서는 채팅·이동·카메라 기능을 사용할 수 있어요.</li>
+      <li>마이크/카메라 권한을 허용해야 할 수 있어요.</li>
+      <li>크롬 브라우저 사용 추천.</li>
+    </ul>
+  </div>
+
+  <div id="zep-container">
+    <iframe
+      id="zep-frame"
+      src="https://zep.us/play/abcd1234"
+      allow="camera; microphone; fullscreen; autoplay"
+    ></iframe>
+  </div>
+</body>
+</html>
